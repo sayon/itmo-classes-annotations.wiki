@@ -14,3 +14,8 @@
 * [Физика-2](https://github.com/sayon/itmo-classes-annotations/wiki/Физика-2)
 * [Математика-2](https://github.com/sayon/itmo-classes-annotations/wiki/Математика-2)
 * [Основы профессиональной деятельности-2](https://github.com/sayon/itmo-classes-annotations/wiki/Основы%20профессиональной%20деятельности-2)
+
+
+
+# Семестр 7
+* [Распределённые вычисления](https://github.com/sayon/itmo-classes-annotations/wiki/Распределённые%20вычисления)
